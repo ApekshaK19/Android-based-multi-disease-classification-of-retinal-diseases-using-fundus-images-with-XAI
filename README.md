@@ -9,7 +9,8 @@ To improve the interpretability of the model, Grad-CAM (Gradient-weighted Class 
 
 An interactive interface is developed using Gradio to allow users to upload retinal images and view the predicted disease category along with its corresponding Grad-CAM visualization.
 
-Objectives
+## **Objectives**
+
 - Develop a deep learning model for multi-class retinal disease classification.
 - Apply transfer learning using the pretrained VGG16 architecture.
 - Classify fundus images into four retinal categories.
@@ -17,7 +18,8 @@ Objectives
 - Develop an interactive interface for image upload and prediction.
 - Improve transparency and interpretability in automated retinal disease screening.
   
-Dataset
+## **Dataset**
+
 Dataset: Retinal Fundus Multi-Disease Image Dataset (RFMiD)
 
 Source: Kaggle – Andrew MVD
@@ -36,10 +38,11 @@ Class	Disease
 3	Diabetic Retinopathy (DR)
 4	Normal
 
-Model Architecture
+## **Model Architecture**
 The project uses a pretrained VGG16 model with ImageNet weights as the feature extraction backbone.
 
 Architecture Components
+
 1. Input Layer: Accepts retinal fundus images of size 224 × 224 × 3.
 2. VGG16: Extracts deep visual features from retinal images.
 3. Flatten Layer: Converts extracted feature maps into a one-dimensional feature vector.
@@ -47,25 +50,29 @@ Architecture Components
 5. Output Layer: Uses Softmax activation to predict one of the four classes.
 The pretrained VGG16 layers are frozen during training, and the additional classification layers are trained for the retinal disease classification task.
 
-Training Configuration
-Parameter	Value
-Architecture	VGG16
-Pretrained Weights	ImageNet
-Input Size	224 × 224
-Batch Size	32
-Optimizer	Adam
-Loss Function	Categorical Crossentropy
-Activation	ReLU, Softmax
-Maximum Epochs	20
-Early Stopping	Enabled
-Learning Rate Reduction	Enabled
+## Training Configuration
+
+| Parameter | Value |
+|:----------|:------|
+| Architecture | VGG16 |
+| Pretrained Weights | ImageNet |
+| Input Size | 224 × 224 |
+| Batch Size | 32 |
+| Optimizer | Adam |
+| Loss Function | Categorical Crossentropy |
+| Activation | ReLU, Softmax |
+| Maximum Epochs | 20 |
+| Early Stopping | Enabled |
+| Learning Rate Reduction | Enabled |
+
 Explainable AI (XAI)
 Grad-CAM
 Grad-CAM is used to understand which regions of a retinal image contribute to the model's classification.
 
 The implementation uses the block5_conv3 layer of VGG16 to generate class-specific activation heatmaps.
 
-Working Process:
+## **Working Process:**
+
 1. Input fundus image is passed through the trained model.
 2. The predicted class is identified.
 3. Gradients of the predicted class are calculated.
@@ -76,6 +83,7 @@ Interactive User Interface
 The project incorporates a Gradio-based interface that allows users to interact with the trained classification model.
 
 Features
+
 - Upload retinal fundus images.
 - Automatic image preprocessing.
 - Predict the retinal disease category.
@@ -83,10 +91,11 @@ Features
 - Generate and display Grad-CAM heatmaps.
 - Visualize the important regions influencing the prediction.
   
-Model Evaluation
+## **Model Evaluation**
 The trained model is evaluated using unseen test images.
 
 Evaluation techniques include:
+
 - Test Accuracy
 - Confusion Matrix
 - Classification Report
@@ -96,6 +105,7 @@ Evaluation techniques include:
 The confusion matrix and classification report are used to analyze the classification performance across all four categories.
 
 Technologies Used
+
 - Python
 - TensorFlow
 - Keras
