@@ -1,5 +1,5 @@
 # Android-based-multi-disease-classification-of-retinal-diseases-using-fundus-images-with-XAI
-**Project Overview**
+## **Project Overview**
 
 Retinal diseases are a major cause of vision impairment and blindness. Early identification of retinal abnormalities is essential for timely diagnosis and treatment.
 
