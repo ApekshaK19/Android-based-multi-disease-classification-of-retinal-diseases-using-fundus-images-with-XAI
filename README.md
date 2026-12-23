@@ -1,5 +1,5 @@
 # Android-based-multi-disease-classification-of-retinal-diseases-using-fundus-images-with-XAI
-Project Overview
+__Project Overview__
 Retinal diseases are a major cause of vision impairment and blindness. Early identification of retinal abnormalities is essential for timely diagnosis and treatment.
 
 This project aims to develop a deep learning-based system for classifying retinal diseases using fundus images. It utilizes transfer learning with the VGG16 architecture to classify retinal images into four categories: Branch Retinal Vein Occlusion (BRVO), Central Retinal Vein Occlusion (CRVO), Diabetic Retinopathy (DR), and Normal.
