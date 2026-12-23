@@ -32,6 +32,7 @@ The dataset is divided into three subsets:
 - Testing Set
   
 Classification Categories
+
 Class	Disease
 1	Branch Retinal Vein Occlusion (BRVO)
 2	Central Retinal Vein Occlusion (CRVO)
@@ -104,7 +105,7 @@ Evaluation techniques include:
 - F1-Score
 The confusion matrix and classification report are used to analyze the classification performance across all four categories.
 
-Technologies Used
+## **Technologies Used**
 
 - Python
 - TensorFlow
