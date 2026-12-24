@@ -34,10 +34,11 @@ The dataset is divided into three subsets:
 Classification Categories
 
 Class	Disease
-1	Branch Retinal Vein Occlusion (BRVO)
-2	Central Retinal Vein Occlusion (CRVO)
-3	Diabetic Retinopathy (DR)
-4	Normal
+
+1.	Branch Retinal Vein Occlusion (BRVO)
+2.	Central Retinal Vein Occlusion (CRVO)
+3.	Diabetic Retinopathy (DR)
+4.	Normal
 
 ## **Model Architecture**
 The project uses a pretrained VGG16 model with ImageNet weights as the feature extraction backbone.
@@ -49,6 +50,7 @@ Architecture Components
 3. Flatten Layer: Converts extracted feature maps into a one-dimensional feature vector.
 4. Dense Layer: Contains 512 neurons with ReLU activation.
 5. Output Layer: Uses Softmax activation to predict one of the four classes.
+   
 The pretrained VGG16 layers are frozen during training, and the additional classification layers are trained for the retinal disease classification task.
 
 ## Training Configuration
@@ -67,7 +69,9 @@ The pretrained VGG16 layers are frozen during training, and the additional class
 | Learning Rate Reduction | Enabled |
 
 Explainable AI (XAI)
-Grad-CAM
+
+Grad-CAM :
+
 Grad-CAM is used to understand which regions of a retinal image contribute to the model's classification.
 
 The implementation uses the block5_conv3 layer of VGG16 to generate class-specific activation heatmaps.
@@ -80,7 +84,9 @@ The implementation uses the block5_conv3 layer of VGG16 to generate class-specif
 4. Feature maps and gradients are combined to generate a heatmap.
 5. The heatmap is resized and overlaid on the original retinal image.
 This provides a visual explanation of the model's prediction.
+
 Interactive User Interface
+
 The project incorporates a Gradio-based interface that allows users to interact with the trained classification model.
 
 Features
